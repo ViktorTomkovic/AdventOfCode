@@ -1,3 +1,4 @@
-/data
-/output
+data/*
+output/
 
+!data/*.t
