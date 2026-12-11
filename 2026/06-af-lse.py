@@ -1,3 +1,5 @@
+# least square error
+
 def solve_linear_system(matrix, rhs):
     """Solve a square system matrix * x = rhs using Gaussian elimination."""
     n = len(rhs)
